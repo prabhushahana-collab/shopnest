@@ -1,0 +1,6 @@
+{
+  "name": "ShopNest",
+  "description": "ShopNest – Your Smart Shopping Destination. Full-stack e-commerce platform with catalog filtering, shopping cart, checkout, order tracking, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
